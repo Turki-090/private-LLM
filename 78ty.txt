@@ -1,0 +1,12 @@
+passwords:
+
+PostSQL : 123
+
+TOKEN: {
+    "user":  {
+                 "id":  "cmpkbg4450000l7y4k7i6i45h",
+                 "name":  "Turki",
+                 "email":  "turki@example.com"      
+             },
+    "accessToken":  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjbXBrYmc0NDUwMDAwbDd5NGs3aTZpNDVoIiwiZW1haWwiOiJ0dXJraUBleGFtcGxlLmNvbSIsImlhdCI6MTc3OTY1OTc1MCwiZXhwIjoxNzgwMjY0NTUwfQ.oETn7-c_C9UEzsS4c6OGWrAwAwikW_S_7VE7_FOn8GA"
+}
